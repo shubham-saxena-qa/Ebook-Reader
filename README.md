@@ -1,8 +1,6 @@
 <div align="center">
 
-# Book Reader
-
-### *Close your eyes. Let the book speak.*
+<img src="banner.svg" alt="Book Reader" width="100%">
 
 ```
       ╭──────────╮  ╭──────────╮
